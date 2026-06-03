@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min Skoleportefølje - Intro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+    <header>
+        <nav>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Intro</a></li>
+                <li><a href="biografi.html">Biografi</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+           
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="velkommen">
+            <h1>Velkommen til min nettside</h1>
+            <p style="float:right; margin-right:30x;">Alaa</p>
+
+          
+        </section>
+
+        <section class="slideshow-seksjon">
+            <h2>Bilder fra året</h2>
+            <p class="undertekst">Her kan du se bilder.</p>
+            
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="bilde.png">
+                    <div class="bilde-tekst">PC BULDING</div>
+                    
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="images.webp" alt="Elektronikk og koding med Raspberry Pi der det gule lyset blinker">
+                    <div class="bilde-tekst">Bilder</div>
+
+                    
+                </div>
+                
+                <div class="mySlides fade">
+                    <img src="Image (3).jpg" alt="Elektronikk og koding med Raspberry Pi der det gule lyset blinker">
+                    <div class="bilde-tekst">KS</div>
+
+                </div>
+
+                 <div class="mySlides fade">
+                    <img src="Image (4).jpg" alt="Elektronikk og koding med Raspberry Pi der det gule lyset blinker">
+                    <div class="bilde-tekst">Pizza</div>
+
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="Image (5).jpg" alt="Elektronikk og koding med Raspberry Pi der det gule lyset blinker">
+                    <div class="bilde-tekst">David</div>
+
+                </div>
+                
+                <div class="mySlides fade">
+                    <img src="Image (6).jpg" alt="Elektronikk og koding med Raspberry Pi der det gule lyset blinker">
+                    <div class="bilde-tekst">Ferdig</div>
+
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="Image (7).jpg" alt="Elektronikk og koding med Raspberry Pi der det gule lyset blinker">
+                    <div class="bilde-tekst">Bok</div>
+
+                </div>
+                <div class="mySlides fade">
+                    <img src="Image (8).jpg" alt="Elektronikk og koding med Raspberry Pi der det gule lyset blinker">
+                    <div class="bilde-tekst">Praksis</div>
+
+                </div>
+
+                 <div class="mySlides fade">
+                    <img src="Image (9).jpg" alt="Elektronikk og koding med Raspberry Pi der det gule lyset blinker">
+                    <div class="bilde-tekst"></div>
+
+                </div>
+
+
+                
+
+                
+                
+
+                <a class="prev" onclick="plusSlides(-1)" aria-label="Forrige bilde">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)" aria-label="Neste bilde">&#10095;</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - 1IMA Tverrfaglig Prosjekt</p>
+    </footer>
+
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        function plusSlides(n) {
+            showSlides(slideIndex += n);
+        }
+
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            if (n > slides.length) {slideIndex = 1}    
+            if (n < 1) {slideIndex = slides.length}
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";  
+            }
+            slides[slideIndex-1].style.display = "block";  
+        }
+    </script>
+
+</body>
+</html>
